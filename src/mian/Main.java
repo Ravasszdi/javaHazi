@@ -9,5 +9,7 @@ package mian;
  * @author HarasztiMihály(SZF_N
  */
 public class Main {
-	
+	public static void main(String[] args) {
+		VarazsloTeszt.main();
+	}
 }
